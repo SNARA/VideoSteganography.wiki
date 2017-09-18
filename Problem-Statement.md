@@ -1,0 +1,1 @@
+Taking individual video elements for hidding secret information is pron to limitation, which can be made more robust by combining these elements.
