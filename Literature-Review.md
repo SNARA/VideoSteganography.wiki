@@ -1,0 +1,1 @@
+.....[1] the author tells us about the limitations of image steganography using jpeg file format.
