@@ -1,0 +1,1 @@
+VideoSteganography is the art of hidding secret information into any of the video components like audio, video, image, animation and data to increase the roboustness of cracking the secret inofmation. It also provides the flexability of embedding more than one secret information at a time in a single video.
